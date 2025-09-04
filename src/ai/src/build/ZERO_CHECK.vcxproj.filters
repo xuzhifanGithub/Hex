@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\36c883cc8d54d3250da04087134c81a3\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7CE45F1E-8058-3C91-9355-BDB1F2F473D5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

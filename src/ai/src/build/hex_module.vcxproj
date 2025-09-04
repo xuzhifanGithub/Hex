@@ -1,0 +1,348 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{087533C7-7E69-3B7E-A17D-D9594C8A5AB6}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22000.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>hex_module</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">hex_module.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">hex_module.cp311-win_amd64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.pyd</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">hex_module.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">hex_module.cp311-win_amd64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.pyd</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">hex_module.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">hex_module.cp311-win_amd64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.pyd</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">hex_module.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">hex_module.cp311-win_amd64</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.pyd</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/include" /external:I "C:/Program Files/python/Include" /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CMAKE_INTDIR="Debug";hex_module_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\";hex_module_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>C:\Program Files\python\libs\python311.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/Debug/hex_module.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/Debug/hex_module.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/include" /external:I "C:/Program Files/python/Include" /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="Release";hex_module_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\";hex_module_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>C:\Program Files\python\libs\python311.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/Release/hex_module.lib</ImportLibrary>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/Release/hex_module.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/include" /external:I "C:/Program Files/python/Include" /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="MinSizeRel";hex_module_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\";hex_module_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>C:\Program Files\python\libs\python311.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/MinSizeRel/hex_module.lib</ImportLibrary>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/MinSizeRel/hex_module.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/include" /external:I "C:/Program Files/python/Include" /bigobj</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="RelWithDebInfo";hex_module_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\";hex_module_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\include;C:\Program Files\python\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>C:\Program Files\python\libs\python311.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/RelWithDebInfo/hex_module.lib</ImportLibrary>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/RelWithDebInfo/hex_module.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"F:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src -BC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build --check-stamp-file C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\FindPythonLibsNew.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Common.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Config.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11ConfigVersion.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Targets.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Tools.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseArguments.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPythonInterp.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckFlagCommonConfig.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"F:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src -BC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build --check-stamp-file C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\FindPythonLibsNew.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Common.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Config.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11ConfigVersion.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Targets.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Tools.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseArguments.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPythonInterp.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckFlagCommonConfig.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"F:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src -BC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build --check-stamp-file C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\FindPythonLibsNew.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Common.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Config.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11ConfigVersion.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Targets.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Tools.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseArguments.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPythonInterp.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckFlagCommonConfig.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"F:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src -BC:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build --check-stamp-file C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\FindPythonLibsNew.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Common.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Config.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11ConfigVersion.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Targets.cmake;C:\Users\lenovo\AppData\Roaming\Python\Python311\site-packages\pybind11\share\cmake\pybind11\pybind11Tools.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\3.29.2\CMakeSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseArguments.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\FindPythonInterp.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckCompilerFlag.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckFlagCommonConfig.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;F:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\cmcts.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\lenovo\Desktop\研究生汇总\强化学习海克斯棋\HexPlay\src\ai\src\build\ZERO_CHECK.vcxproj">
+      <Project>{857F7229-ADD4-3E40-8ECB-18F106E003AD}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

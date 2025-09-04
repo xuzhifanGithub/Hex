@@ -1,0 +1,322 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.6.3+07e294721 for .NET Framework
+      生成启动时间为 2025/8/31 16:00:36。
+      
+      节点 1 上的项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\3.29.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        正在创建目录“Debug\\CompilerIdCXX.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\3.29.2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\3.29.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:01.24
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/3.29.2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:64 (try_compile)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-htvnxf"
+      binary: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-htvnxf"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-htvnxf'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_57632.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.6.3+07e294721 for .NET Framework
+        生成启动时间为 2025/8/31 16:00:38。
+        
+        节点 1 上的项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-htvnxf\\cmTC_57632.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_57632.dir\\Debug\\”。
+          正在创建目录“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-htvnxf\\Debug\\”。
+          正在创建目录“cmTC_57632.dir\\Debug\\cmTC_57632.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_57632.dir\\Debug\\cmTC_57632.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_57632.dir\\Debug\\\\" /Fd"cmTC_57632.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "F:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.36.32537 版
+          CMakeCXXCompilerABI.cpp
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_57632.dir\\Debug\\\\" /Fd"cmTC_57632.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "F:\\Program Files\\CMake\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-htvnxf\\Debug\\cmTC_57632.exe" /INCREMENTAL /ILK:"cmTC_57632.dir\\Debug\\cmTC_57632.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-htvnxf/Debug/cmTC_57632.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-htvnxf/Debug/cmTC_57632.lib" /MACHINE:X64  /machine:x64 cmTC_57632.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_57632.vcxproj -> C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-htvnxf\\Debug\\cmTC_57632.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_57632.dir\\Debug\\cmTC_57632.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_57632.dir\\Debug\\cmTC_57632.tlog\\cmTC_57632.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-htvnxf\\cmTC_57632.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:01.23
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:170 (message)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.36.32532/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:207 (cmake_determine_linker_id)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.36.32532/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.36.32537.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/share/cmake/pybind11/pybind11Common.cmake:287 (check_cxx_compiler_flag)"
+      - "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/share/cmake/pybind11/pybind11Common.cmake:354 (_pybind11_return_if_cxx_and_linker_flags_work)"
+      - "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/share/cmake/pybind11/pybind11Common.cmake:399 (_pybind11_generate_lto)"
+      - "C:/Users/lenovo/AppData/Roaming/Python/Python311/site-packages/pybind11/share/cmake/pybind11/pybind11Config.cmake:250 (include)"
+      - "CMakeLists.txt:9 (find_package)"
+    checks:
+      - "Performing Test HAS_MSVC_GL_LTCG"
+    directories:
+      source: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-3k2pfk"
+      binary: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-3k2pfk"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: ""
+    buildResult:
+      variable: "HAS_MSVC_GL_LTCG"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-3k2pfk'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_97e12.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.6.3+07e294721 for .NET Framework
+        生成启动时间为 2025/8/31 16:07:42。
+        
+        节点 1 上的项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\cmTC_97e12.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_97e12.dir\\Debug\\”。
+          正在创建目录“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\Debug\\”。
+          正在创建目录“cmTC_97e12.dir\\Debug\\cmTC_97e12.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_97e12.dir\\Debug\\cmTC_97e12.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /GL /D _MBCS /D WIN32 /D _WINDOWS /D HAS_MSVC_GL_LTCG /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_97e12.dir\\Debug\\\\" /Fd"cmTC_97e12.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\src.cxx"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.36.32537 版
+          src.cxx
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /GL /D _MBCS /D WIN32 /D _WINDOWS /D HAS_MSVC_GL_LTCG /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_97e12.dir\\Debug\\\\" /Fd"cmTC_97e12.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\src.cxx"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\Debug\\cmTC_97e12.exe" /INCREMENTAL /ILK:"cmTC_97e12.dir\\Debug\\cmTC_97e12.ilk" /NOLOGO "-LTCG" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-3k2pfk/Debug/cmTC_97e12.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-3k2pfk/Debug/cmTC_97e12.lib" /MACHINE:X64  /machine:x64 cmTC_97e12.dir\\Debug\\src.obj
+        LINK : warning LNK4075: 忽略“/INCREMENTAL”(由于“/LTCG”规范) [C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\cmTC_97e12.vcxproj]
+          正在生成代码
+          已完成代码的生成
+          cmTC_97e12.vcxproj -> C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\Debug\\cmTC_97e12.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_97e12.dir\\Debug\\cmTC_97e12.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_97e12.dir\\Debug\\cmTC_97e12.tlog\\cmTC_97e12.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\cmTC_97e12.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+        
+        “C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\cmTC_97e12.vcxproj”(默认目标) (1) ->
+        (Link 目标) -> 
+          LINK : warning LNK4075: 忽略“/INCREMENTAL”(由于“/LTCG”规范) [C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-3k2pfk\\cmTC_97e12.vcxproj]
+        
+            1 个警告
+            0 个错误
+        
+        已用时间 00:00:01.44
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/FindOpenMP.cmake:219 (try_compile)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/FindOpenMP.cmake:487 (_OPENMP_GET_FLAGS)"
+      - "CMakeLists.txt:13 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-6770qt"
+      binary: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-6770qt"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_openmp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-6770qt'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_167a2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.6.3+07e294721 for .NET Framework
+        生成启动时间为 2025/8/31 16:07:44。
+        
+        节点 1 上的项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\cmTC_167a2.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_167a2.dir\\Debug\\”。
+          正在创建目录“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\Debug\\”。
+          正在创建目录“cmTC_167a2.dir\\Debug\\cmTC_167a2.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_167a2.dir\\Debug\\cmTC_167a2.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /Fo"cmTC_167a2.dir\\Debug\\\\" /Fd"cmTC_167a2.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\OpenMPTryFlag.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.36.32537 版
+          OpenMPTryFlag.cpp
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /Fo"cmTC_167a2.dir\\Debug\\\\" /Fd"cmTC_167a2.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\OpenMPTryFlag.cpp"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\Debug\\cmTC_167a2.exe" /INCREMENTAL /ILK:"cmTC_167a2.dir\\Debug\\cmTC_167a2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-6770qt/Debug/cmTC_167a2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-6770qt/Debug/cmTC_167a2.lib" /MACHINE:X64  /machine:x64 cmTC_167a2.dir\\Debug\\OpenMPTryFlag.obj
+          cmTC_167a2.vcxproj -> C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\Debug\\cmTC_167a2.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_167a2.dir\\Debug\\cmTC_167a2.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_167a2.dir\\Debug\\cmTC_167a2.tlog\\cmTC_167a2.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6770qt\\cmTC_167a2.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.81
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/FindOpenMP.cmake:421 (try_compile)"
+      - "F:/Program Files/CMake/share/cmake-3.29/Modules/FindOpenMP.cmake:561 (_OPENMP_GET_SPEC_DATE)"
+      - "CMakeLists.txt:13 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-5vgs7g"
+      binary: "C:/Users/lenovo/Desktop/\u7814\u7a76\u751f\u6c47\u603b/\u5f3a\u5316\u5b66\u4e60\u6d77\u514b\u65af\u68cb/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-5vgs7g"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: ""
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-5vgs7g'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_13a5a.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.6.3+07e294721 for .NET Framework
+        生成启动时间为 2025/8/31 16:07:45。
+        
+        节点 1 上的项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\cmTC_13a5a.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_13a5a.dir\\Debug\\”。
+          正在创建目录“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\Debug\\”。
+          正在创建目录“cmTC_13a5a.dir\\Debug\\cmTC_13a5a.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_13a5a.dir\\Debug\\cmTC_13a5a.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /Fo"cmTC_13a5a.dir\\Debug\\\\" /Fd"cmTC_13a5a.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\OpenMPCheckVersion.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.36.32537 版
+          OpenMPCheckVersion.cpp
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /Fo"cmTC_13a5a.dir\\Debug\\\\" /Fd"cmTC_13a5a.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\OpenMPCheckVersion.cpp"
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.36.32532\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\Debug\\cmTC_13a5a.exe" /INCREMENTAL /ILK:"cmTC_13a5a.dir\\Debug\\cmTC_13a5a.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-5vgs7g/Debug/cmTC_13a5a.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/lenovo/Desktop/研究生汇总/强化学习海克斯棋/HexPlay/src/ai/src/build/CMakeFiles/CMakeScratch/TryCompile-5vgs7g/Debug/cmTC_13a5a.lib" /MACHINE:X64  /machine:x64 cmTC_13a5a.dir\\Debug\\OpenMPCheckVersion.obj
+          cmTC_13a5a.vcxproj -> C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\Debug\\cmTC_13a5a.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_13a5a.dir\\Debug\\cmTC_13a5a.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_13a5a.dir\\Debug\\cmTC_13a5a.tlog\\cmTC_13a5a.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\lenovo\\Desktop\\研究生汇总\\强化学习海克斯棋\\HexPlay\\src\\ai\\src\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5vgs7g\\cmTC_13a5a.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:01.14
+        
+      exitCode: 0
+...
