@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-AlphaZero 五子棋（Gomoku）训练流水线的实现。
+训练流水线的实现。
 """
 
 from __future__ import print_function
@@ -9,6 +9,7 @@ import numpy as np
 from collections import defaultdict, deque
 from mcts_pure import MCTSPlayer as MCTS_Pure
 from mcts_alphaZero import MCTSPlayer
+
 
 import sys
 import os
@@ -20,10 +21,11 @@ sys.path.append(project_root)
 from src.core.hexSimulator import HexSimulator, WHITE_HEX, BLACK_HEX
 from src.alphaZero.policy_value_net_pytorch import PolicyValueNet
 import matplotlib.pyplot as plt
+import torch
 
 
 class TrainPipeline():
-    def __init__(self, simulator, init_model=None):
+    def __init__(self, simulator, init_model=None,use_gpu=True):
         # —— 棋盘与游戏参数 ——
         # self.board_width = 6       # 棋盘宽度（列数）
         # self.board_height = 6      # 棋盘高度（行数）
@@ -35,14 +37,14 @@ class TrainPipeline():
         self.learn_rate = 2e-3     # 基础学习率（会按 KL 自适应缩放）
         self.lr_multiplier = 1.0   # 学习率乘子：根据 KL 散度自适应调节
         self.temp = 1.0            # 温度系数（自对弈时用于策略抽样的平滑度）
-        self.n_playout = 400       # 每一步棋 MCTS 模拟次数（带策略-价值网络）
+        self.n_playout = 1000       # 每一步棋 MCTS 模拟次数（带策略-价值网络）
         self.c_puct = 5            # PUCT 探索系数（越大越鼓励探索）
         self.buffer_size = 10000   # 经验回放缓存容量
         self.batch_size = 512      # 每次更新的 mini-batch 样本数
         self.data_buffer = deque(maxlen=self.buffer_size)  # 自对弈数据缓存
         self.play_batch_size = 1   # 每次收集多少盘自对弈数据
         self.epochs = 5            # 每次更新对同一批数据迭代次数
-        self.kl_targ = 0.02        # 目标 KL 散度（用于动态调学习率/早停）
+        self.kl_targ = 0.05        # 目标 KL 散度（用于动态调学习率/早停）
         self.check_freq = 50       # 每隔多少个 batch 做一次对局评估
         self.game_batch_num = 1500 # 总训练批次数（外层循环）
         self.best_win_ratio = 0.0  # 历史最佳胜率（对纯 MCTS）
@@ -54,12 +56,24 @@ class TrainPipeline():
             # 从已存在的策略-价值网络开始训练
             self.policy_value_net = PolicyValueNet(self.board_width,
                                                    self.board_height,
-                                                   model_file=init_model)
+                                                   model_file=init_model,
+                                                   use_gpu=True)
+            if torch.cuda.is_available():
+                print("CUDA is available! Using GPU.")
+                print("Device name:", torch.cuda.get_device_name(0))
+            else:
+                print("CUDA is not available. Using CPU.")
             print("已加载模型")
         else:
             # 从随机初始化的策略-价值网络开始训练
             self.policy_value_net = PolicyValueNet(self.board_width,
-                                                   self.board_height)
+                                                   self.board_height,
+                                                   use_gpu=True)
+            if torch.cuda.is_available():
+                print("CUDA is available! Using GPU.")
+                print("Device name:", torch.cuda.get_device_name(0))
+            else:
+                print("CUDA is not available. Using CPU.")
             print("新建模型")
 
         # 带策略-价值网络评估的 MCTS 玩家（用于自对弈与评估）
@@ -77,37 +91,39 @@ class TrainPipeline():
         self.win_ratios = []
 
     def get_equi_data(self, play_data):
-        """通过旋转/翻转做数据增强。
+        """
+        基于 Hex 规则的数据增强。
+        只保留不会破坏边界目标的对称变换：
+          - 180° 旋转
+          - 水平翻转
+          - 垂直翻转
         参数:
-            play_data: 列表，元素形如 (state, mcts_prob, winner_z)
-                - state: 若干棋盘平面堆叠的数组，形状通常为 [C, H, W]
-                - mcts_prob: 每个落子位置的先验概率向量，长度 H*W
-                - winner_z: 胜负结果标记，从当前玩家视角，胜=1，负=-1，平=0
+            play_data: 列表，每个元素是 (state, mcts_prob, winner_z)
         返回:
-            扩展后的样本列表，包含 90°/180°/270° 旋转及水平翻转的等价样本。
-
-        说明：
-        - 使用 np.rot90 / np.fliplr / np.flipud 对 state 与 mcts_prob 同步变换，
-          保证动作概率与坐标对应关系不变；
-        - 对 mcts_prob 先 reshape 成 [H, W] 做同样的几何变换，再按原有顺序 flatten。
+            扩展后的样本列表
         """
         extend_data = []
+        H, W = self.board_height, self.board_width
+
         for state, mcts_prob, winner in play_data:
-            for i in [1, 2, 3, 4]:
-                # 逆时针旋转 i*90°
-                equi_state = np.array([np.rot90(s, i) for s in state])
-                # 先把先验概率铺回棋盘，再做同样的旋转/翻转以对齐坐标
-                equi_mcts_prob = np.rot90(np.flipud(
-                    mcts_prob.reshape(self.board_height, self.board_width)), i)
-                extend_data.append((equi_state,
-                                    np.flipud(equi_mcts_prob).flatten(),
-                                    winner))
-                # 水平翻转（镜像）
-                equi_state = np.array([np.fliplr(s) for s in equi_state])
-                equi_mcts_prob = np.fliplr(equi_mcts_prob)
-                extend_data.append((equi_state,
-                                    np.flipud(equi_mcts_prob).flatten(),
-                                    winner))
+            # 原始
+            extend_data.append((state, mcts_prob, winner))
+
+            # --- 180° 旋转 ---
+            equi_state = np.array([np.rot90(s, 2) for s in state])
+            equi_mcts_prob = np.rot90(mcts_prob.reshape(H, W), 2).flatten()
+            extend_data.append((equi_state, equi_mcts_prob, winner))
+
+            # --- 水平翻转 ---
+            equi_state = np.array([np.fliplr(s) for s in state])
+            equi_mcts_prob = np.fliplr(mcts_prob.reshape(H, W)).flatten()
+            extend_data.append((equi_state, equi_mcts_prob, winner))
+
+            # --- 垂直翻转 ---
+            equi_state = np.array([np.flipud(s) for s in state])
+            equi_mcts_prob = np.flipud(mcts_prob.reshape(H, W)).flatten()
+            extend_data.append((equi_state, equi_mcts_prob, winner))
+
         return extend_data
 
     def collect_selfplay_data(self, n_games=1):
@@ -158,9 +174,9 @@ class TrainPipeline():
                 break
         # —— 按 KL 自适应调整学习率乘子 ——
         if kl > self.kl_targ * 2 and self.lr_multiplier > 0.1:
-            self.lr_multiplier /= 1.5
+            self.lr_multiplier /= 1.1
         elif kl < self.kl_targ / 2 and self.lr_multiplier < 10:
-            self.lr_multiplier *= 1.5
+            self.lr_multiplier *= 1.1
 
         # 解释方差（explained variance）：衡量价值头对回报的拟合程度，越接近 1 越好
         explained_var_old = (1 -
@@ -192,7 +208,7 @@ class TrainPipeline():
         """
         用纯 MCTS 玩家（不依赖网络）对当前训练好的策略进行评估。
         说明：仅用于监控训练进度，不作为最终强度结论。
-        指标：胜率 = (网络方胜场 + 0.5 * 平局) / 对局数。
+        指标：胜率 = (网络方胜场 ) / 对局数。
         """
         current_mcts_player = MCTSPlayer(self.policy_value_net.policy_value_fn,
                                          c_puct=self.c_puct,
@@ -208,19 +224,15 @@ class TrainPipeline():
                 winner = self.simulator.start_play(current_mcts_player,
                                                    pure_mcts_player,
                                                    is_shown=0)
-                if winner == 1:  # 先手胜
+                if winner == BLACK_HEX:  # 先手胜
                     net_wins += 1
-                elif winner == 0:  # 平局
-                    net_wins += 0.5
             else:
                 # 网络方后手
                 winner = self.simulator.start_play(pure_mcts_player,
                                                    current_mcts_player,
                                                    is_shown=0)
-                if winner == -1:  # 后手胜
+                if winner == WHITE_HEX:  # 后手胜
                     net_wins += 1
-                elif winner == 0:  # 平局
-                    net_wins += 0.5
             win_cnt[winner] += 1
 
         win_ratio = net_wins / n_games
@@ -294,6 +306,8 @@ class TrainPipeline():
         axes[1, 1].axis('off')
 
         plt.tight_layout(rect=[0, 0.03, 1, 0.95])
+
+        fig.savefig("training_metrics.png", dpi=300)
         plt.show()
 
     def run(self):
@@ -337,5 +351,5 @@ class TrainPipeline():
 if __name__ == '__main__':
     simulator = HexSimulator(size=7)
     model_path = f'./current_policy_size_{simulator.size}.model'
-    training_pipeline = TrainPipeline(simulator=simulator,init_model=model_path)
+    training_pipeline = TrainPipeline(simulator=simulator,use_gpu=True)
     training_pipeline.run()
